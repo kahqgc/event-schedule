@@ -21,7 +21,7 @@
 
 img{
 display: block; /*changes it from inline to block*/
-max-width: 90%; /*responsiveness to changes in viewport size*/
+max-width: 90%; /*responsiveness to changes in viewport size */
 margin: 2rem auto;
 border-radius: 10px;
 }

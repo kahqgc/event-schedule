@@ -57,7 +57,7 @@ export default function AddANote({ eventId }) {
     if (savedCategory) {
       setCategory(savedCategory);
     }
-  }, [eventId]);
+  }, [eventId]); /*run when eventID changes*/
 
   return (
     <div className="add-a-note-box">

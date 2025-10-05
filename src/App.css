@@ -17,7 +17,7 @@ body {
 
 /* flex box to stack children vertically*/
 #root, #app {
-  display: flex;
+  display: flex; /*footer sits at bottom*/
   flex-direction: column;
 }
 

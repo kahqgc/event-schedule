@@ -1,8 +1,8 @@
 import "./Button.css";
 
-export default function EditButton({ handleEdit }) {
+export default function EditButton({ onClick }) {
     return (
-        <button type="submit" className="edit" onClick={handleEdit} >
+        <button type="button" className="edit" onClick={onClick} >
             Edit
         </button>
     )

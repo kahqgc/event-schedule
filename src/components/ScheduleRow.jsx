@@ -3,7 +3,7 @@ import ScheduleCell from "./ScheduleCell";
 export default function ScheduleRow({ slot, stages, setScheduledEvent }) {
   /*Helper function to find specific session that matches the given stage within the current time slot*/
   function getSession(stage) {
-    return slot.sessions.find((session) => session.stage === stage); /*find the session that matches the current stage name in this time slot*/
+    return slot.sessions.find((session) => session.stage === stage); /*find the session that matches the current stage name in this time slot similar to react weather data example*/
   }
 
   return (

@@ -6,6 +6,6 @@ export default function SavedNote({ savedNote, category, handleEdit }){
            (<div className="saved-note" >
                             <p><strong>Note:</strong>{savedNote}</p> 
                             <p><strong>Reminder Type:</strong>{category}</p>
-                            <EditButton handleEdit={handleEdit} />
+                            <EditButton onClick={handleEdit} />
                         </div>)
                     )}

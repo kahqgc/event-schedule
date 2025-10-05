@@ -13,7 +13,7 @@ export default function Form({
       <label htmlFor="note">Note: </label>
       <textarea
         id="note" //connect label to text area
-        value={textArea} // keeps content in text area when toggling between save and edit
+        value={textArea} // binds textArea state to the value of <textarea>, keeps content in text area when toggling between save and edit
         onChange={handleTextAreaChange}
         placeholder="Write your notes here"
       />
